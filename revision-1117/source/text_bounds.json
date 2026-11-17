@@ -820,13 +820,33 @@
     ]
   },
   {
-    "text": "More expected wins \u2192 higher rank \u2192 target q_G",
+    "text": "Expected wins \u2192 higher rank \u2192 listwise target distribution",
     "section": "Method",
     "box": [
       691.0,
       454.14199999999994,
-      929.76,
+      983.354,
       463.162109375
+    ]
+  },
+  {
+    "text": "q",
+    "section": "Method",
+    "box": [
+      987.5,
+      454.16210937499994,
+      993.85,
+      463.162109375
+    ]
+  },
+  {
+    "text": "G",
+    "section": "Method",
+    "box": [
+      994.3,
+      460.28945312499997,
+      999.38,
+      466.489453125
     ]
   },
   {
@@ -880,13 +900,33 @@
     ]
   },
   {
-    "text": "B  Turn expected wins into local target q_G",
+    "text": "B  Turn expected wins into local target",
     "section": "Method",
     "box": [
       1041.0,
       316.85820312499993,
-      1268.0601250000002,
-      326.28599999999994
+      1245.708125,
+      326.258203125
+    ]
+  },
+  {
+    "text": "q",
+    "section": "Method",
+    "box": [
+      1250.0,
+      316.85820312499993,
+      1256.604,
+      326.258203125
+    ]
+  },
+  {
+    "text": "G",
+    "section": "Method",
+    "box": [
+      1257.1000000000001,
+      323.13750000000005,
+      1262.434,
+      329.5374999999999
     ]
   },
   {

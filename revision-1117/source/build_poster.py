@@ -130,13 +130,15 @@ for yy,label,prob in [(413,'A beats B','0.75'),(429,'A beats C','0.80'),(445,'B 
 arrow(830,426,845,426,TEAL)
 for yy,label,val,bw,col in [(413,'A','1.55',86,TEAL),(429,'B','0.90',50,BLUE),(445,'C','0.55',31,MUTE)]:
  text(852,yy,label,8.3,col,True);rect(866,yy-9,bw,9,col,1);text(988,yy,val,8.2,col,True,'right')
-text(691,461,'More expected wins → higher rank → target q_G',9.0,TEAL,True)
+text(691,461,'Expected wins → higher rank → listwise target distribution',9.0,TEAL,True)
+text(987.5,461,'q',9.0,TEAL,True);text(994.3,465,'G',6.2,TEAL,True)
 # C: two different conditional statements, no unconditional preservation claim.
 para(1041,212,305,'Exploration broadens ideas but can include weaker jokes. Preferences guide quality; KL limits drift.',9.6,12.5)
 text(1041,256,'A  Bound the gap in normalized path humor',9.4,BLUE,True)
 fbox(1041,264,305,24,r'$1-\mathbb{E}_{r\sim P_\theta}[\tilde h_G(r)]\leq (1-\alpha)\delta$',10.5)
 text(1041,301,'Best-path mass α; other paths’ mean gap ≤ δ.',9.1,MUTE)
-text(1041,324,'B  Turn expected wins into local target q_G',9.4,TEAL,True)
+text(1041,324,'B  Turn expected wins into local target',9.4,TEAL,True)
+text(1250,324,'q',9.4,TEAL,True);text(1257.1,328,'G',6.4,TEAL,True)
 text(1041,341,'Favor captions that beat more alternatives.',9.5,INK)
 text(1041,364,'C  Update the policy near the CoT reference',9.3,BLUE,True)
 fbox(1041,373,305,28,r'$\mathcal{L}=-\mathbb{E}[\sum_k q_G(m_k)\log\pi_\theta(c_k\mid I)]+\beta\Delta_{\mathrm{KL}}$',9.3)
