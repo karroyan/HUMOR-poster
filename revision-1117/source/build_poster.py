@@ -79,10 +79,15 @@ for name,marks in [('Xueyan Li','*1'),('Yingyi Xue','*1,2'),('Mengjie Jiang','3'
  text(xx,90,name,10.6,INK,True);xx+=measure(name,10.6,True)+1
  text(xx,85,marks,7.3,INK,True);xx+=measure(marks,7.3,True)+13
 text(25,104,'[1] Shanghai AI Laboratory   [2] Fudan University   [3] Columbia Engineering, Columbia University   [4] CUHK MMLab',8.7,MUTE)
-title_text(1375,42,'HUMOR',36,TEAL,align='right');text(1375,65,'NeurIPS 2026',10.8,INK,True,'right')
-text(1375,82,'Hierarchical Understanding and Meme Optimization',8.6,TEAL,align='right')
-pic('arxiv-qr',1110,14,64)
-pic('god-mascot',1184,14,42)
+rect(740,11,635,91,PALE,6)
+pic('project-qr',758,17,60);text(788,91,'PROJECT',7.5,TEAL,True,'center')
+pic('arxiv-qr',830,17,60);text(860,91,'PAPER',7.5,TEAL,True,'center')
+pic('god-mascot',904,15,58)
+title_text(990,51,'HUMOR',48,TEAL)
+text(1355,47,'NeurIPS 2026',11.5,INK,True,'right')
+text(990,73,'Hierarchical Understanding and Meme Optimization',9.5,TEAL)
+text(990,94,'godsmeme.opendilab.org.cn',8.0,MUTE)
+text(1355,94,'arXiv 2512.24555',8.0,MUTE,align='right')
 rule(25,108,1375,108,TEAL,.8)
 # 01: end on the two questions that A and B will answer.
 panel('Task',25,119,270,365,'01  What turns a template\ninto a meme?',TEAL)
