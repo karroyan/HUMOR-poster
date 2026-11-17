@@ -1,0 +1,18 @@
+{
+  "body_unchanged": true,
+  "overlaps": [],
+  "pdf_fonts": [
+    "/FNVZCU+DMSerifText-Italic",
+    "/FNIIJM+DMSerifText-Regular",
+    "/DWFIPH+DejaVuSans-Bold",
+    "/FEBYEA+DejaVuSans-Bold",
+    "/GZYEIE+DejaVuSans-Oblique",
+    "/GZXDRO+DejaVuSans-Oblique",
+    "/EXSUIU+DejaVuSans",
+    "/BQNOTF+DejaVuSans",
+    "/FGOXIY+DejaVuSansDisplay",
+    "/FAISSF+STIXNonUnicode-Italic",
+    "/CBYVNA+STIXSizeOneSym-Regular"
+  ],
+  "figma_client_tested": false
+}
